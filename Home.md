@@ -239,3 +239,7 @@ Use standard nomenclature where possible.
 Use long names for long scopes.
 Avoid encodings.
 Names should describe side effects.
+
+
+
+Information obtained from https://dzone.com/articles/clean-code-summary-and-key-points
